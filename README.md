@@ -1,123 +1,31 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Menna%20Baligh&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Backend%20Developer%20%E2%80%A2%20Laravel%20%E2%80%A2%20CS%20Student%20%40%20Mansoura%20University&descAlignY=55&descSize=15" width="100%"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/header-v1.svg"/><img src="assets/header-v1.svg" alt="Menna Baligh Hamdy"/></picture>
+
+<a href="https://menna-baligh-portfolio-nine.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PORTFOLIO-0d1117?style=flat-square&logo=vercel&logoColor=ffffff"/><img src="https://img.shields.io/badge/PORTFOLIO-ffffff?style=flat-square&logo=vercel&logoColor=000000" alt="Portfolio"/></picture></a>
+<a href="https://linkedin.com/in/menna-baligh-29643b348"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LINKEDIN-0d1117?style=flat-square&logo=linkedin&logoColor=ffffff"/><img src="https://img.shields.io/badge/LINKEDIN-ffffff?style=flat-square&logo=linkedin&logoColor=000000" alt="LinkedIn"/></picture></a>
+<a href="https://t.me/MennaBaligh"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/TELEGRAM-0d1117?style=flat-square&logo=telegram&logoColor=ffffff"/><img src="https://img.shields.io/badge/TELEGRAM-ffffff?style=flat-square&logo=telegram&logoColor=000000" alt="Telegram"/></picture></a>
+<a href="mailto:mennabaligh317@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/EMAIL-0d1117?style=flat-square&logo=gmail&logoColor=ffffff"/><img src="https://img.shields.io/badge/EMAIL-ffffff?style=flat-square&logo=gmail&logoColor=000000" alt="Email"/></picture></a>
 
 </div>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s01.svg"/><img src="assets/s01.svg" alt="01 — whoami"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/whoami.svg"/><img src="assets/whoami.svg" alt="About Menna Baligh Hamdy"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s02.svg"/><img src="assets/s02.svg" alt="02 — telemetry"/></picture>
 
 <div align="center">
 
-### 👩‍💻 About Me
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Menna-Baligh&theme=github_dark&bg_color=00000000&title_color=ffffff&text_color=888888&icon_color=aaaaaa&border_color=444444"/><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Menna-Baligh&theme=default&bg_color=00000000&title_color=171717&text_color=555555&icon_color=444444&border_color=c0c0c0" width="48%" alt="GitHub statistics"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Menna-Baligh&theme=github_dark&bg_color=00000000&title_color=ffffff&text_color=888888&border_color=444444"/><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Menna-Baligh&theme=default&bg_color=00000000&title_color=171717&text_color=555555&border_color=c0c0c0" width="48%" alt="Repository languages"/></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Menna-Baligh&bg_color=00000000&color=ffffff&line=ffffff&point=ffffff&area_color=ffffff&area=true&hide_border=true&radius=0&custom_title=CONTRIBUTION%20TELEMETRY"/><img src="https://github-readme-activity-graph.vercel.app/graph?username=Menna-Baligh&bg_color=00000000&color=000000&line=000000&point=000000&area_color=000000&area=true&hide_border=true&radius=0&custom_title=CONTRIBUTION%20TELEMETRY" width="97%" alt="GitHub contribution activity"/></picture>
 
 </div>
 
-<br/>
-
-- 🎓 &nbsp; CS student at **Faculty of Computer & Information Sciences, Mansoura University**
-- 💼 &nbsp; Backend Developer focused on **PHP & Laravel**
-- 🌱 &nbsp; Currently leveling up in **Advanced Laravel · RESTful APIs · Software Engineering**
-- 🤝 &nbsp; Open to **collaborations, internships & new opportunities**
-
-
-<br/>
-
----
-
-<div align="center">
-
-### 🛠️ Tech Stack
-
-<br/>
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Filament](https://img.shields.io/badge/Filament-FDAE4B?style=for-the-badge&logo=laravel&logoColor=white)
-
-</div>
-
----
-
-<div align="center">
-  
-### 📊 GitHub Stats
- 
-<br/>
-<!-- github-profile-summary-cards — أكثر استقراراً من readme-stats -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Menna-Baligh&theme=tokyonight" width="100%"/>
-<br/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Menna-Baligh&theme=tokyonight" width="32%"/>
-&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Menna-Baligh&theme=tokyonight" width="32%"/>
-&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Menna-Baligh&theme=tokyonight" width="32%"/>
-<br/><br/>
- 
-<!-- Dynamic badges from GitHub API — مضمونة 100% -->
-![Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Menna-Baligh&query=public_repos&label=Public%20Repos&color=1f6feb&style=for-the-badge&logo=github)
-![Followers](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Menna-Baligh&query=followers&label=Followers&color=238636&style=for-the-badge&logo=github)
-![Following](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Menna-Baligh&query=following&label=Following&color=8957e5&style=for-the-badge&logo=github)
- 
-</div>
-
----
-
-<div align="center">
-
-### 🏅 Highlights & Badges
-
-<br/>
-
-![Pull Shark](https://img.shields.io/badge/🦈%20Pull%20Shark-×2-0075ff?style=for-the-badge)
-![PHP](https://img.shields.io/badge/Backend%20Dev-PHP%20%26%20Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Open Source](https://img.shields.io/badge/Open%20to-Opportunities-28a745?style=for-the-badge&logo=github&logoColor=white)
-![Repos](https://img.shields.io/badge/Public%20Repos-35-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
----
-
-<div align="center">
-
-### 📈 Contribution Graph
-
-<br/>
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Menna-Baligh&bg_color=1a1b27&color=628fdb&line=628fdb&point=ff6b6b&area=true&hide_border=true)](https://github.com/Menna-Baligh)
-
-</div>
-
----
-
-
-
-<div align="center">
-
-### 🌐 Connect With Me
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/menna-baligh-29643b348)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mennabaligh317@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/menna___baligh)
-[![X](https://img.shields.io/badge/X%20%2F%20Twitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/mennabaligh11)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/Manona.Baligh)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=Menna-Baligh&color=628fdb&style=flat-square&label=Profile+Views)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
-
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s03.svg"/><img src="assets/s03.svg" alt="03 — the route"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/timeline.svg"/><img src="assets/timeline.svg" alt="Education timeline"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s04.svg"/><img src="assets/s04.svg" alt="04 — stack"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"/><img src="assets/stack.svg" alt="Technical stack"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s05.svg"/><img src="assets/s05.svg" alt="05 — current focus"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/focus.svg"/><img src="assets/focus.svg" alt="Currently learning"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"/><img src="assets/footer.svg" alt="Current status"/></picture>
