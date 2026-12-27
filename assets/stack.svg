@@ -1,0 +1,20 @@
+<svg viewBox="0 0 1000 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Technical stack">
+  <style>.mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }</style>
+  <text class="mono" x="48" y="34" font-size="11" fill="#555555" letter-spacing="2.5">BACKEND</text>
+  <text class="mono" x="280" y="34" font-size="14" fill="#171717">PHP · Laravel · RESTful APIs · OOP · MVC · Queues &amp; Jobs · Laravel Reverb</text>
+
+  <text class="mono" x="48" y="74" font-size="11" fill="#555555" letter-spacing="2.5">DATABASES</text>
+  <text class="mono" x="280" y="74" font-size="14" fill="#171717">MySQL · Eloquent ORM · Database Design · Query Optimization</text>
+
+  <text class="mono" x="48" y="114" font-size="11" fill="#555555" letter-spacing="2.5">FRONTEND</text>
+  <text class="mono" x="280" y="114" font-size="14" fill="#171717">JavaScript · HTML5 · CSS3 · Bootstrap · Blade Templates (Basic)</text>
+
+  <text class="mono" x="48" y="154" font-size="11" fill="#555555" letter-spacing="2.5">TESTING &amp; API DOCS</text>
+  <text class="mono" x="280" y="154" font-size="14" fill="#171717">Pest · Unit Testing · Feature Testing · Postman · Scribe · Scalar</text>
+
+  <text class="mono" x="48" y="194" font-size="11" fill="#555555" letter-spacing="2.5">INTEGRATIONS</text>
+  <text class="mono" x="280" y="194" font-size="14" fill="#171717">Paymob · Stripe · Firebase / FCM · Azure Blob Storage · Google OAuth · OTP · Email &amp; SMS</text>
+
+  <text class="mono" x="48" y="234" font-size="11" fill="#555555" letter-spacing="2.5">DEVOPS &amp; TOOLING</text>
+  <text class="mono" x="280" y="234" font-size="14" fill="#171717">Git · GitHub · GitHub Actions · CI/CD · Railway · cPanel · VS Code · XAMPP</text>
+</svg>

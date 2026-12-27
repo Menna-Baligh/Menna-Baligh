@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Menna Baligh Hamdy — Backend Developer">
+  <text x="0" y="24" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2.5">PORTFOLIO — INDEX Nº 001</text>
+  <text x="1200" y="24" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2.5">MANSOURA, EGYPT</text>
+  <line x1="0" y1="40" x2="1200" y2="40" stroke="#30363D" stroke-width="1"/>
+
+  <text x="0" y="106" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1">Menna Baligh Hamdy</text>
+  <text x="0" y="140" fill="#BFC0C2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="0.5">Backend Developer — PHP &amp; Laravel</text>
+  <text x="0" y="174" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Specializing in PHP and Laravel, focused on building reliable web applications and well-structured RESTful APIs.</text>
+  <text x="0" y="206" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.5">FOCUS: BACKEND DEVELOPMENT  ·  LARAVEL  ·  REST APIS  ·  DATABASE OPTIMIZATION</text>
+
+  <line x1="0" y1="226" x2="1200" y2="226" stroke="#30363D" stroke-width="1"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg viewBox="0 0 1000 116" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="2022 to 2026 — Mansoura University">
+  <style>.mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }</style>
+  <line x1="48" y1="48" x2="952" y2="48" stroke="#444444" stroke-width="1.5"/>
+  <circle cx="48" cy="48" r="4.5" fill="#888888"/>
+  <circle cx="952" cy="48" r="4.5" fill="#DDDDDD"/>
+  <text class="mono" x="48" y="26" font-size="12" font-weight="600" letter-spacing="2" fill="#888888">2022</text>
+  <text class="mono" x="952" y="26" text-anchor="end" font-size="12" font-weight="600" letter-spacing="2" fill="#DDDDDD">2026</text>
+  <text class="mono" x="48" y="82" font-size="14" fill="#DDDDDD">Mansoura University — Bachelor&apos;s Degree in Computer Science</text>
+  <text class="mono" x="952" y="82" text-anchor="end" font-size="12" letter-spacing="1.5" fill="#888888">GRADUATED — 2026</text>
+</svg>

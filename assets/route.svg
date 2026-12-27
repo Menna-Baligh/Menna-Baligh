@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="2022 to 2026 — Mansoura University">
+  <line x1="40" y1="42" x2="1160" y2="42" stroke="#30363D" stroke-width="1.5"/>
+  <circle cx="40" cy="42" r="4" fill="#8B949E"/>
+  <circle cx="1160" cy="42" r="4" fill="#F0F6FC"/>
+  <text x="40" y="22" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.5">2022</text>
+  <text x="1160" y="22" text-anchor="end" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.5">2026</text>
+  <text x="40" y="70" fill="#BFC0C2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.5">MANSOURA UNIVERSITY  —  B.SC. IN COMPUTER SCIENCE</text>
+  <text x="1160" y="70" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.5">GRADUATED 2026</text>
+</svg>
